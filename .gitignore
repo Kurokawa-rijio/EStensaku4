@@ -1,0 +1,24 @@
+# 本人情報・過去ES・ログイン後の採用情報は手元だけに保存する。
+/past_es/*
+!/past_es/.gitkeep
+/profile/*
+!/profile/.gitkeep
+/companies/*
+!/companies/.gitkeep
+/drafts/
+/private/
+# 認証情報をリポジトリに保存しない（念のための保護）。
+.env
+.env.*
+credentials.*
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+# Python の生成物
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
